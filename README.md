@@ -30,6 +30,8 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,aws,git,github,vscode,postman,figma&perline=8" />
 </p>
+
+
 ## 🛠️ Technical Skills
 
 <p align="center">
@@ -125,4 +127,11 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=2500&color=58A6FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together." />
+</p>
+
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rana-Meet/Rana-Meet/output/github-contribution-grid-snake-dark.svg" />
 </p>
