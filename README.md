@@ -25,19 +25,11 @@
 - 🤝 Open to internships, collaborations and job opportunities
 
 ---
-## 🤖 AI & Generative AI
+## ⚙️ Tools & Technologies
 
-- Python for AI Development
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- RAG (Retrieval-Augmented Generation)
-- Vector Databases
-- Embeddings and Semantic Search
-- AI API Integration
-- LangChain
-- Hugging Face
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,git,github,vscode,postman,figma&perline=8" />
+</p>
 ## 🛠️ Technical Skills
 
 <p align="center">
